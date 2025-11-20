@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36616.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Firma.PortalWWW", "Firma.PortalWWW.csproj", "{16617DDD-05E2-42D9-B6E3-910D7708B46D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Firma.Intranet", "..\Firma.Intranet\Firma.Intranet.csproj", "{A6526A77-C8A9-410E-B8F9-96471302BB17}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{16617DDD-05E2-42D9-B6E3-910D7708B46D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{16617DDD-05E2-42D9-B6E3-910D7708B46D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{16617DDD-05E2-42D9-B6E3-910D7708B46D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{16617DDD-05E2-42D9-B6E3-910D7708B46D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A6526A77-C8A9-410E-B8F9-96471302BB17}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A6526A77-C8A9-410E-B8F9-96471302BB17}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A6526A77-C8A9-410E-B8F9-96471302BB17}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A6526A77-C8A9-410E-B8F9-96471302BB17}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {186B75FA-5632-4B48-8F92-58525D7C985C}
+	EndGlobalSection
+EndGlobal
